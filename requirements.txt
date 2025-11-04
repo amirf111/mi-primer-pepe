@@ -1,0 +1,10 @@
+# Beamer to Manim - Dependencias
+
+# Manim Community Edition - Motor de animación
+manim>=0.18.0
+
+# Para mejorar la calidad de renderizado
+pillow>=10.0.0
+
+# Utilidades adicionales
+numpy>=1.24.0
