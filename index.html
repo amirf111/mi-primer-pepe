@@ -1,34 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>bruno puto</title>
-<link rel="stylesheet" href="estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Login con PDO</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+    body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .home-container {
+        background: white;
+        padding: 50px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        max-width: 600px;
+    }
+    .home-container h1 {
+        color: #667eea;
+        margin-bottom: 20px;
+    }
+    .home-container p {
+        margin-bottom: 30px;
+        color: #666;
+    }
+    .button-group {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+</style>
 </head>
 <body>
+<div class="home-container">
 <header>
-<h1>chino gay, un pay day</h1>
+<h1>Sistema de Login con PDO</h1>
 </header>
-<nav>
-<ul>
-<li><a href="que">Inicio</a></li>
-<li><a href="so">Acerca de</a></li>
-<li><a href="#contacto">Contacto</a></li>
-</ul>
+<p>Bienvenido al sistema genérico de login con PDO y altas de usuarios. Este sistema incluye autenticación segura, registro de usuarios y gestión de sesiones.</p>
+<nav class="button-group">
+<a href="login.php" class="btn btn-primary">Iniciar Sesión</a>
+<a href="register.php" class="btn btn-primary">Registrarse</a>
+<a href="dashboard.php" class="btn btn-secondary">Dashboard</a>
 </nav>
-<section id="hodorico">
-<h2>chino puto</h2>
-<p>lensho.</p>
-</section>
-<section id="botas">
-<h2>Acerca de Mí</h2>
-<p>un fort</p>
-</section>
-<section id="contacto">
-<h2>Contacto</h2>
-<p>wen</p>
-</section>
-<footer>
-<p>Derechos de autor &copy; 2023. Todos los derechos reservados.</p>
-</footer>
+</div>
 </body>
 </html>
